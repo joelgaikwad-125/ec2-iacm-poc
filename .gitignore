@@ -1,0 +1,12 @@
+# Terraform files
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Sensitive files
+*.pem
+*.key
+*.tfvars
+
+# OS files
+.DS_Store
